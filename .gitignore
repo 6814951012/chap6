@@ -1,0 +1,14 @@
+# Python virtual environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Model downloads and local screenshots/data artifacts
+/.cache/
+/cache/
+
+# Editor/OS files
+.vscode/
+.DS_Store
+Thumbs.db
